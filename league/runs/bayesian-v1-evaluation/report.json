@@ -1,0 +1,1369 @@
+{
+  "format": "perudo-league-report-1",
+  "suite": {
+    "format": "perudo-suite-1",
+    "id": "evaluation-v1",
+    "split": "evaluation",
+    "rules_version": "perudo-1.0",
+    "seed": 20261119,
+    "cycles": 20,
+    "opponents": {
+      "random": {
+        "checkpoint": "baselines-v1",
+        "class": "RandomAgent",
+        "parameters": {}
+      },
+      "probability": {
+        "checkpoint": "baselines-v1",
+        "class": "ProbabilityAgent",
+        "parameters": {}
+      },
+      "bayesian": {
+        "checkpoint": "baselines-v1",
+        "class": "BayesianAgent",
+        "parameters": {}
+      },
+      "conservative": {
+        "checkpoint": "baselines-v1",
+        "class": "ConservativeAgent",
+        "parameters": {}
+      },
+      "aggressive": {
+        "checkpoint": "baselines-v1",
+        "class": "AggressiveAgent",
+        "parameters": {}
+      },
+      "bluff": {
+        "checkpoint": "baselines-v1",
+        "class": "BluffAgent",
+        "parameters": {}
+      }
+    },
+    "tables": [
+      {
+        "id": "duel-random",
+        "opponents": [
+          "random"
+        ]
+      },
+      {
+        "id": "duel-probability",
+        "opponents": [
+          "probability"
+        ]
+      },
+      {
+        "id": "duel-bayesian",
+        "opponents": [
+          "bayesian"
+        ]
+      },
+      {
+        "id": "duel-conservative",
+        "opponents": [
+          "conservative"
+        ]
+      },
+      {
+        "id": "duel-aggressive",
+        "opponents": [
+          "aggressive"
+        ]
+      },
+      {
+        "id": "duel-bluff",
+        "opponents": [
+          "bluff"
+        ]
+      },
+      {
+        "id": "mixed-3",
+        "opponents": [
+          "probability",
+          "bluff"
+        ]
+      },
+      {
+        "id": "mixed-4",
+        "opponents": [
+          "conservative",
+          "aggressive",
+          "bayesian"
+        ]
+      },
+      {
+        "id": "mixed-5",
+        "opponents": [
+          "probability",
+          "bayesian",
+          "aggressive",
+          "bluff"
+        ]
+      },
+      {
+        "id": "bayesian-heavy-5",
+        "opponents": [
+          "bayesian",
+          "bayesian",
+          "bayesian",
+          "bayesian"
+        ]
+      }
+    ],
+    "promotion": {
+      "alpha": 0.05,
+      "min_macro_gain": 0.02,
+      "max_table_loss": 0.05
+    }
+  },
+  "suite_sha256": "d00e44659390ff8a648f315dc82e003403262bf32b6b4b4005353933138ef92a",
+  "candidate": {
+    "id": "bayesian-v1",
+    "policy": {
+      "checkpoint": "baselines-v1",
+      "class": "BayesianAgent",
+      "parameters": {}
+    }
+  },
+  "candidate_manifest": {
+    "format": "perudo-policy-1",
+    "id": "baselines-v1",
+    "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+    "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+    "classes": [
+      "RandomAgent",
+      "ProbabilityAgent",
+      "BayesianAgent",
+      "ConservativeAgent",
+      "AggressiveAgent",
+      "BluffAgent"
+    ]
+  },
+  "opponent_manifests": {
+    "random": {
+      "format": "perudo-policy-1",
+      "id": "baselines-v1",
+      "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+      "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+      "classes": [
+        "RandomAgent",
+        "ProbabilityAgent",
+        "BayesianAgent",
+        "ConservativeAgent",
+        "AggressiveAgent",
+        "BluffAgent"
+      ]
+    },
+    "probability": {
+      "format": "perudo-policy-1",
+      "id": "baselines-v1",
+      "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+      "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+      "classes": [
+        "RandomAgent",
+        "ProbabilityAgent",
+        "BayesianAgent",
+        "ConservativeAgent",
+        "AggressiveAgent",
+        "BluffAgent"
+      ]
+    },
+    "bayesian": {
+      "format": "perudo-policy-1",
+      "id": "baselines-v1",
+      "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+      "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+      "classes": [
+        "RandomAgent",
+        "ProbabilityAgent",
+        "BayesianAgent",
+        "ConservativeAgent",
+        "AggressiveAgent",
+        "BluffAgent"
+      ]
+    },
+    "conservative": {
+      "format": "perudo-policy-1",
+      "id": "baselines-v1",
+      "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+      "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+      "classes": [
+        "RandomAgent",
+        "ProbabilityAgent",
+        "BayesianAgent",
+        "ConservativeAgent",
+        "AggressiveAgent",
+        "BluffAgent"
+      ]
+    },
+    "aggressive": {
+      "format": "perudo-policy-1",
+      "id": "baselines-v1",
+      "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+      "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+      "classes": [
+        "RandomAgent",
+        "ProbabilityAgent",
+        "BayesianAgent",
+        "ConservativeAgent",
+        "AggressiveAgent",
+        "BluffAgent"
+      ]
+    },
+    "bluff": {
+      "format": "perudo-policy-1",
+      "id": "baselines-v1",
+      "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+      "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+      "classes": [
+        "RandomAgent",
+        "ProbabilityAgent",
+        "BayesianAgent",
+        "ConservativeAgent",
+        "AggressiveAgent",
+        "BluffAgent"
+      ]
+    }
+  },
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "evaluation_code_sha256": {
+    "league.py": "33d25d71415b2cf9dee8e18f085d7cfc240df934a9c5b24c8a13572101637604",
+    "runner.py": "42887c5a9b85438278c87c711a3c5c461d130933f72c445ac74b1c2e1610f507",
+    "checkpoints.py": "7276da4e2b859d8cc8e7eed04f1774cbade60259df3c42b1ca5eccc7223a0fb1",
+    "engine.py": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687"
+  },
+  "tables": {
+    "duel-random": {
+      "players": 2,
+      "opponents": [
+        "random"
+      ],
+      "games": 80,
+      "wins": 80,
+      "win_rate": 1.0,
+      "wilson_95_interval": [
+        0.9541818704644728,
+        0.9999999999999999
+      ],
+      "mean_game_rounds": 5.1375,
+      "mean_final_dice": 4.8625,
+      "dice_lost_per_active_round": 0.0267639902676399,
+      "challenge_accuracy": 0.9750623441396509,
+      "challenges": 401,
+      "mean_decision_ms": 1.3077984360325061,
+      "by_seat": {
+        "0": {
+          "games": 40,
+          "wins": 40,
+          "win_rate": 1.0,
+          "wilson_95_interval": [
+            0.9123783988027135,
+            1.0
+          ],
+          "mean_game_rounds": 5.225,
+          "mean_final_dice": 4.775,
+          "dice_lost_per_active_round": 0.0430622009569378,
+          "challenge_accuracy": 0.9607843137254902,
+          "challenges": 204,
+          "mean_decision_ms": 1.3462403069504283
+        },
+        "1": {
+          "games": 40,
+          "wins": 40,
+          "win_rate": 1.0,
+          "wilson_95_interval": [
+            0.9123783988027135,
+            1.0
+          ],
+          "mean_game_rounds": 5.05,
+          "mean_final_dice": 4.95,
+          "dice_lost_per_active_round": 0.009900990099009901,
+          "challenge_accuracy": 0.9898477157360406,
+          "challenges": 197,
+          "mean_decision_ms": 1.2667440107803563
+        }
+      },
+      "by_start_offset": {
+        "0": {
+          "games": 40,
+          "wins": 40,
+          "win_rate": 1.0,
+          "wilson_95_interval": [
+            0.9123783988027135,
+            1.0
+          ],
+          "mean_game_rounds": 5.2,
+          "mean_final_dice": 4.8,
+          "dice_lost_per_active_round": 0.038461538461538464,
+          "challenge_accuracy": 0.9653465346534653,
+          "challenges": 202,
+          "mean_decision_ms": 1.3176460878626592
+        },
+        "1": {
+          "games": 40,
+          "wins": 40,
+          "win_rate": 1.0,
+          "wilson_95_interval": [
+            0.9123783988027135,
+            1.0
+          ],
+          "mean_game_rounds": 5.075,
+          "mean_final_dice": 4.925,
+          "dice_lost_per_active_round": 0.014778325123152709,
+          "challenge_accuracy": 0.9849246231155779,
+          "challenges": 199,
+          "mean_decision_ms": 1.296242518068551
+        }
+      }
+    },
+    "duel-probability": {
+      "players": 2,
+      "opponents": [
+        "probability"
+      ],
+      "games": 80,
+      "wins": 74,
+      "win_rate": 0.925,
+      "wilson_95_interval": [
+        0.8458798391878072,
+        0.9651747507069949
+      ],
+      "mean_game_rounds": 6.3875,
+      "mean_final_dice": 3.3875,
+      "dice_lost_per_active_round": 0.25244618395303325,
+      "challenge_accuracy": 0.5801526717557252,
+      "challenges": 131,
+      "mean_decision_ms": 1.0406780875736914,
+      "by_seat": {
+        "0": {
+          "games": 40,
+          "wins": 35,
+          "win_rate": 0.875,
+          "wilson_95_interval": [
+            0.738878801611489,
+            0.945404997490546
+          ],
+          "mean_game_rounds": 6.45,
+          "mean_final_dice": 3.2,
+          "dice_lost_per_active_round": 0.27906976744186046,
+          "challenge_accuracy": 0.5573770491803278,
+          "challenges": 61,
+          "mean_decision_ms": 1.0550968149887505
+        },
+        "1": {
+          "games": 40,
+          "wins": 39,
+          "win_rate": 0.975,
+          "wilson_95_interval": [
+            0.8711863103652591,
+            0.9955731684973186
+          ],
+          "mean_game_rounds": 6.325,
+          "mean_final_dice": 3.575,
+          "dice_lost_per_active_round": 0.22529644268774704,
+          "challenge_accuracy": 0.6,
+          "challenges": 70,
+          "mean_decision_ms": 1.0262363637831697
+        }
+      },
+      "by_start_offset": {
+        "0": {
+          "games": 40,
+          "wins": 37,
+          "win_rate": 0.925,
+          "wilson_95_interval": [
+            0.8013576647568946,
+            0.9741639742254119
+          ],
+          "mean_game_rounds": 6.3,
+          "mean_final_dice": 3.425,
+          "dice_lost_per_active_round": 0.25,
+          "challenge_accuracy": 0.5625,
+          "challenges": 64,
+          "mean_decision_ms": 1.0973503177140516
+        },
+        "1": {
+          "games": 40,
+          "wins": 37,
+          "win_rate": 0.925,
+          "wilson_95_interval": [
+            0.8013576647568946,
+            0.9741639742254119
+          ],
+          "mean_game_rounds": 6.475,
+          "mean_final_dice": 3.35,
+          "dice_lost_per_active_round": 0.2548262548262548,
+          "challenge_accuracy": 0.5970149253731343,
+          "challenges": 67,
+          "mean_decision_ms": 0.9842761542384523
+        }
+      }
+    },
+    "duel-bayesian": {
+      "players": 2,
+      "opponents": [
+        "bayesian"
+      ],
+      "games": 80,
+      "wins": 40,
+      "win_rate": 0.5,
+      "wilson_95_interval": [
+        0.3929741508611972,
+        0.6070258491388028
+      ],
+      "mean_game_rounds": 6.9625,
+      "mean_final_dice": 1.5,
+      "dice_lost_per_active_round": 0.5026929982046678,
+      "challenge_accuracy": 0.6524822695035462,
+      "challenges": 282,
+      "mean_decision_ms": 0.7120100073455714,
+      "by_seat": {
+        "0": {
+          "games": 40,
+          "wins": 20,
+          "win_rate": 0.5,
+          "wilson_95_interval": [
+            0.35199526933465386,
+            0.6480047306653461
+          ],
+          "mean_game_rounds": 7.175,
+          "mean_final_dice": 1.375,
+          "dice_lost_per_active_round": 0.5052264808362369,
+          "challenge_accuracy": 0.6423841059602649,
+          "challenges": 151,
+          "mean_decision_ms": 0.7073772100590949
+        },
+        "1": {
+          "games": 40,
+          "wins": 20,
+          "win_rate": 0.5,
+          "wilson_95_interval": [
+            0.35199526933465386,
+            0.6480047306653461
+          ],
+          "mean_game_rounds": 6.75,
+          "mean_final_dice": 1.625,
+          "dice_lost_per_active_round": 0.5,
+          "challenge_accuracy": 0.6641221374045801,
+          "challenges": 131,
+          "mean_decision_ms": 0.7168160455438463
+        }
+      },
+      "by_start_offset": {
+        "0": {
+          "games": 40,
+          "wins": 22,
+          "win_rate": 0.55,
+          "wilson_95_interval": [
+            0.39829091798932054,
+            0.6929469218909508
+          ],
+          "mean_game_rounds": 6.9,
+          "mean_final_dice": 1.675,
+          "dice_lost_per_active_round": 0.48188405797101447,
+          "challenge_accuracy": 0.6976744186046512,
+          "challenges": 129,
+          "mean_decision_ms": 0.7425638913696605
+        },
+        "1": {
+          "games": 40,
+          "wins": 18,
+          "win_rate": 0.45,
+          "wilson_95_interval": [
+            0.3070530781090492,
+            0.6017090820106794
+          ],
+          "mean_game_rounds": 7.025,
+          "mean_final_dice": 1.325,
+          "dice_lost_per_active_round": 0.5231316725978647,
+          "challenge_accuracy": 0.6143790849673203,
+          "challenges": 153,
+          "mean_decision_ms": 0.6826271781098621
+        }
+      }
+    },
+    "duel-conservative": {
+      "players": 2,
+      "opponents": [
+        "conservative"
+      ],
+      "games": 80,
+      "wins": 76,
+      "win_rate": 0.95,
+      "wilson_95_interval": [
+        0.8783772379535698,
+        0.9803864454644556
+      ],
+      "mean_game_rounds": 6.3125,
+      "mean_final_dice": 3.5375,
+      "dice_lost_per_active_round": 0.2316831683168317,
+      "challenge_accuracy": 0.2169811320754717,
+      "challenges": 106,
+      "mean_decision_ms": 0.3005719769394116,
+      "by_seat": {
+        "0": {
+          "games": 40,
+          "wins": 40,
+          "win_rate": 1.0,
+          "wilson_95_interval": [
+            0.9123783988027135,
+            1.0
+          ],
+          "mean_game_rounds": 6.275,
+          "mean_final_dice": 3.725,
+          "dice_lost_per_active_round": 0.20318725099601595,
+          "challenge_accuracy": 0.2,
+          "challenges": 50,
+          "mean_decision_ms": 0.2784739628010993
+        },
+        "1": {
+          "games": 40,
+          "wins": 36,
+          "win_rate": 0.9,
+          "wilson_95_interval": [
+            0.7694822477247771,
+            0.9604204713173936
+          ],
+          "mean_game_rounds": 6.35,
+          "mean_final_dice": 3.35,
+          "dice_lost_per_active_round": 0.25984251968503935,
+          "challenge_accuracy": 0.23214285714285715,
+          "challenges": 56,
+          "mean_decision_ms": 0.3211990706319849
+        }
+      },
+      "by_start_offset": {
+        "0": {
+          "games": 40,
+          "wins": 38,
+          "win_rate": 0.95,
+          "wilson_95_interval": [
+            0.8349612263085903,
+            0.9861793326138516
+          ],
+          "mean_game_rounds": 6.4,
+          "mean_final_dice": 3.45,
+          "dice_lost_per_active_round": 0.2421875,
+          "challenge_accuracy": 0.16363636363636364,
+          "challenges": 55,
+          "mean_decision_ms": 0.2827552948323612
+        },
+        "1": {
+          "games": 40,
+          "wins": 38,
+          "win_rate": 0.95,
+          "wilson_95_interval": [
+            0.8349612263085903,
+            0.9861793326138516
+          ],
+          "mean_game_rounds": 6.225,
+          "mean_final_dice": 3.625,
+          "dice_lost_per_active_round": 0.22088353413654618,
+          "challenge_accuracy": 0.27450980392156865,
+          "challenges": 51,
+          "mean_decision_ms": 0.3188803531955202
+        }
+      }
+    },
+    "duel-aggressive": {
+      "players": 2,
+      "opponents": [
+        "aggressive"
+      ],
+      "games": 80,
+      "wins": 55,
+      "win_rate": 0.6875,
+      "wilson_95_interval": [
+        0.5793222425531256,
+        0.7784959588710517
+      ],
+      "mean_game_rounds": 6.575,
+      "mean_final_dice": 2.6,
+      "dice_lost_per_active_round": 0.3650190114068441,
+      "challenge_accuracy": 0.7316017316017316,
+      "challenges": 231,
+      "mean_decision_ms": 0.7734015146552613,
+      "by_seat": {
+        "0": {
+          "games": 40,
+          "wins": 23,
+          "win_rate": 0.575,
+          "wilson_95_interval": [
+            0.42195068541991065,
+            0.7149060744004962
+          ],
+          "mean_game_rounds": 6.75,
+          "mean_final_dice": 2.075,
+          "dice_lost_per_active_round": 0.43333333333333335,
+          "challenge_accuracy": 0.6896551724137931,
+          "challenges": 116,
+          "mean_decision_ms": 0.8166023257527818
+        },
+        "1": {
+          "games": 40,
+          "wins": 32,
+          "win_rate": 0.8,
+          "wilson_95_interval": [
+            0.652426936536005,
+            0.895000102745623
+          ],
+          "mean_game_rounds": 6.4,
+          "mean_final_dice": 3.125,
+          "dice_lost_per_active_round": 0.29296875,
+          "challenge_accuracy": 0.7739130434782608,
+          "challenges": 115,
+          "mean_decision_ms": 0.7240837745527822
+        }
+      },
+      "by_start_offset": {
+        "0": {
+          "games": 40,
+          "wins": 28,
+          "win_rate": 0.7,
+          "wilson_95_interval": [
+            0.5456998118185507,
+            0.8192515477025347
+          ],
+          "mean_game_rounds": 6.7,
+          "mean_final_dice": 2.6,
+          "dice_lost_per_active_round": 0.3582089552238806,
+          "challenge_accuracy": 0.7192982456140351,
+          "challenges": 114,
+          "mean_decision_ms": 0.9081085484566582
+        },
+        "1": {
+          "games": 40,
+          "wins": 27,
+          "win_rate": 0.675,
+          "wilson_95_interval": [
+            0.5201774618987768,
+            0.799154977682173
+          ],
+          "mean_game_rounds": 6.45,
+          "mean_final_dice": 2.6,
+          "dice_lost_per_active_round": 0.37209302325581395,
+          "challenge_accuracy": 0.7435897435897436,
+          "challenges": 117,
+          "mean_decision_ms": 0.6204694115748519
+        }
+      }
+    },
+    "duel-bluff": {
+      "players": 2,
+      "opponents": [
+        "bluff"
+      ],
+      "games": 80,
+      "wins": 75,
+      "win_rate": 0.9375,
+      "wilson_95_interval": [
+        0.8618985123272557,
+        0.973010624329158
+      ],
+      "mean_game_rounds": 6.2375,
+      "mean_final_dice": 3.5875,
+      "dice_lost_per_active_round": 0.22645290581162325,
+      "challenge_accuracy": 0.7819148936170213,
+      "challenges": 188,
+      "mean_decision_ms": 0.568794599188271,
+      "by_seat": {
+        "0": {
+          "games": 40,
+          "wins": 37,
+          "win_rate": 0.925,
+          "wilson_95_interval": [
+            0.8013576647568946,
+            0.9741639742254119
+          ],
+          "mean_game_rounds": 6.25,
+          "mean_final_dice": 3.575,
+          "dice_lost_per_active_round": 0.228,
+          "challenge_accuracy": 0.7894736842105263,
+          "challenges": 95,
+          "mean_decision_ms": 0.5765933106936144
+        },
+        "1": {
+          "games": 40,
+          "wins": 38,
+          "win_rate": 0.95,
+          "wilson_95_interval": [
+            0.8349612263085903,
+            0.9861793326138516
+          ],
+          "mean_game_rounds": 6.225,
+          "mean_final_dice": 3.6,
+          "dice_lost_per_active_round": 0.2248995983935743,
+          "challenge_accuracy": 0.7741935483870968,
+          "challenges": 93,
+          "mean_decision_ms": 0.5607474331570937
+        }
+      },
+      "by_start_offset": {
+        "0": {
+          "games": 40,
+          "wins": 38,
+          "win_rate": 0.95,
+          "wilson_95_interval": [
+            0.8349612263085903,
+            0.9861793326138516
+          ],
+          "mean_game_rounds": 6.025,
+          "mean_final_dice": 3.85,
+          "dice_lost_per_active_round": 0.1908713692946058,
+          "challenge_accuracy": 0.8369565217391305,
+          "challenges": 92,
+          "mean_decision_ms": 0.5993544012160552
+        },
+        "1": {
+          "games": 40,
+          "wins": 37,
+          "win_rate": 0.925,
+          "wilson_95_interval": [
+            0.8013576647568946,
+            0.9741639742254119
+          ],
+          "mean_game_rounds": 6.45,
+          "mean_final_dice": 3.325,
+          "dice_lost_per_active_round": 0.2596899224806202,
+          "challenge_accuracy": 0.7291666666666666,
+          "challenges": 96,
+          "mean_decision_ms": 0.538867068926579
+        }
+      }
+    },
+    "mixed-3": {
+      "players": 3,
+      "opponents": [
+        "probability",
+        "bluff"
+      ],
+      "games": 180,
+      "wins": 132,
+      "win_rate": 0.7333333333333333,
+      "wilson_95_interval": [
+        0.6643484172192241,
+        0.792567017084023
+      ],
+      "mean_game_rounds": 11.777777777777779,
+      "mean_final_dice": 2.55,
+      "dice_lost_per_active_round": 0.20990004759638267,
+      "challenge_accuracy": 0.6192236598890942,
+      "challenges": 541,
+      "mean_decision_ms": 2.1916268347691177,
+      "by_seat": {
+        "0": {
+          "games": 60,
+          "wins": 40,
+          "win_rate": 0.6666666666666666,
+          "wilson_95_interval": [
+            0.5405686645211968,
+            0.7727073847647731
+          ],
+          "mean_game_rounds": 11.75,
+          "mean_final_dice": 2.4,
+          "dice_lost_per_active_round": 0.22478386167146974,
+          "challenge_accuracy": 0.6187845303867403,
+          "challenges": 181,
+          "mean_decision_ms": 2.1823905339714944
+        },
+        "1": {
+          "games": 60,
+          "wins": 44,
+          "win_rate": 0.7333333333333333,
+          "wilson_95_interval": [
+            0.6099128690331636,
+            0.8286735999671945
+          ],
+          "mean_game_rounds": 11.75,
+          "mean_final_dice": 2.566666666666667,
+          "dice_lost_per_active_round": 0.20797720797720798,
+          "challenge_accuracy": 0.5909090909090909,
+          "challenges": 176,
+          "mean_decision_ms": 2.396648350447692
+        },
+        "2": {
+          "games": 60,
+          "wins": 48,
+          "win_rate": 0.8,
+          "wilson_95_interval": [
+            0.6821819419437211,
+            0.8817149467710251
+          ],
+          "mean_game_rounds": 11.833333333333334,
+          "mean_final_dice": 2.683333333333333,
+          "dice_lost_per_active_round": 0.1971631205673759,
+          "challenge_accuracy": 0.6467391304347826,
+          "challenges": 184,
+          "mean_decision_ms": 1.9899702691282672
+        }
+      },
+      "by_start_offset": {
+        "0": {
+          "games": 60,
+          "wins": 45,
+          "win_rate": 0.75,
+          "wilson_95_interval": [
+            0.6276792992295218,
+            0.8422347746994333
+          ],
+          "mean_game_rounds": 11.65,
+          "mean_final_dice": 2.65,
+          "dice_lost_per_active_round": 0.20346320346320346,
+          "challenge_accuracy": 0.6598984771573604,
+          "challenges": 197,
+          "mean_decision_ms": 2.2237536437085526
+        },
+        "1": {
+          "games": 60,
+          "wins": 51,
+          "win_rate": 0.85,
+          "wilson_95_interval": [
+            0.7388541093022145,
+            0.9190255941983225
+          ],
+          "mean_game_rounds": 11.616666666666667,
+          "mean_final_dice": 3,
+          "dice_lost_per_active_round": 0.1729106628242075,
+          "challenge_accuracy": 0.6329113924050633,
+          "challenges": 158,
+          "mean_decision_ms": 2.2323957237153307
+        },
+        "2": {
+          "games": 60,
+          "wins": 36,
+          "win_rate": 0.6,
+          "wilson_95_interval": [
+            0.4736605349204075,
+            0.7143050946511744
+          ],
+          "mean_game_rounds": 12.066666666666666,
+          "mean_final_dice": 2,
+          "dice_lost_per_active_round": 0.25210084033613445,
+          "challenge_accuracy": 0.5645161290322581,
+          "challenges": 186,
+          "mean_decision_ms": 2.1200025047931614
+        }
+      }
+    },
+    "mixed-4": {
+      "players": 4,
+      "opponents": [
+        "conservative",
+        "aggressive",
+        "bayesian"
+      ],
+      "games": 320,
+      "wins": 134,
+      "win_rate": 0.41875,
+      "wilson_95_interval": [
+        0.36597219793416125,
+        0.4734554028759266
+      ],
+      "mean_game_rounds": 16.8875,
+      "mean_final_dice": 1.33125,
+      "dice_lost_per_active_round": 0.23827887152425412,
+      "challenge_accuracy": 0.6068548387096774,
+      "challenges": 1488,
+      "mean_decision_ms": 2.3159661395185673,
+      "by_seat": {
+        "0": {
+          "games": 80,
+          "wins": 34,
+          "win_rate": 0.425,
+          "wilson_95_interval": [
+            0.3225656178960177,
+            0.5343071015343113
+          ],
+          "mean_game_rounds": 16.7625,
+          "mean_final_dice": 1.4,
+          "dice_lost_per_active_round": 0.23414634146341465,
+          "challenge_accuracy": 0.6108108108108108,
+          "challenges": 370,
+          "mean_decision_ms": 2.5031752387612873
+        },
+        "1": {
+          "games": 80,
+          "wins": 37,
+          "win_rate": 0.4625,
+          "wilson_95_interval": [
+            0.35747993562785246,
+            0.570956424087312
+          ],
+          "mean_game_rounds": 16.925,
+          "mean_final_dice": 1.4625,
+          "dice_lost_per_active_round": 0.2297077922077922,
+          "challenge_accuracy": 0.637883008356546,
+          "challenges": 359,
+          "mean_decision_ms": 2.285075388081931
+        },
+        "2": {
+          "games": 80,
+          "wins": 35,
+          "win_rate": 0.4375,
+          "wilson_95_interval": [
+            0.33413860916143806,
+            0.5465886570305026
+          ],
+          "mean_game_rounds": 17.05,
+          "mean_final_dice": 1.325,
+          "dice_lost_per_active_round": 0.24237427864798022,
+          "challenge_accuracy": 0.574468085106383,
+          "challenges": 376,
+          "mean_decision_ms": 2.289785066803384
+        },
+        "3": {
+          "games": 80,
+          "wins": 28,
+          "win_rate": 0.35,
+          "wilson_95_interval": [
+            0.25454550534873466,
+            0.45919993351192334
+          ],
+          "mean_game_rounds": 16.8125,
+          "mean_final_dice": 1.1375,
+          "dice_lost_per_active_round": 0.24680511182108625,
+          "challenge_accuracy": 0.6057441253263708,
+          "challenges": 383,
+          "mean_decision_ms": 2.1937437727282374
+        }
+      },
+      "by_start_offset": {
+        "0": {
+          "games": 80,
+          "wins": 32,
+          "win_rate": 0.4,
+          "wilson_95_interval": [
+            0.2996182759587093,
+            0.509545349948396
+          ],
+          "mean_game_rounds": 16.9875,
+          "mean_final_dice": 1.2125,
+          "dice_lost_per_active_round": 0.24162679425837322,
+          "challenge_accuracy": 0.6123595505617978,
+          "challenges": 356,
+          "mean_decision_ms": 2.4906088609427144
+        },
+        "1": {
+          "games": 80,
+          "wins": 27,
+          "win_rate": 0.3375,
+          "wilson_95_interval": [
+            0.24345612608081602,
+            0.4464347660182303
+          ],
+          "mean_game_rounds": 16.95,
+          "mean_final_dice": 1.05,
+          "dice_lost_per_active_round": 0.26245847176079734,
+          "challenge_accuracy": 0.5710455764075067,
+          "challenges": 373,
+          "mean_decision_ms": 2.4389436646592095
+        },
+        "2": {
+          "games": 80,
+          "wins": 38,
+          "win_rate": 0.475,
+          "wilson_95_interval": [
+            0.36924733297407564,
+            0.5830435735027005
+          ],
+          "mean_game_rounds": 16.8875,
+          "mean_final_dice": 1.5625,
+          "dice_lost_per_active_round": 0.22357723577235772,
+          "challenge_accuracy": 0.6181318681318682,
+          "challenges": 364,
+          "mean_decision_ms": 2.2341078493711533
+        },
+        "3": {
+          "games": 80,
+          "wins": 37,
+          "win_rate": 0.4625,
+          "wilson_95_interval": [
+            0.35747993562785246,
+            0.570956424087312
+          ],
+          "mean_game_rounds": 16.725,
+          "mean_final_dice": 1.5,
+          "dice_lost_per_active_round": 0.22598870056497175,
+          "challenge_accuracy": 0.6253164556962025,
+          "challenges": 395,
+          "mean_decision_ms": 2.0993741106356474
+        }
+      }
+    },
+    "mixed-5": {
+      "players": 5,
+      "opponents": [
+        "probability",
+        "bayesian",
+        "aggressive",
+        "bluff"
+      ],
+      "games": 500,
+      "wins": 206,
+      "win_rate": 0.412,
+      "wilson_95_interval": [
+        0.369688475931219,
+        0.4556534079900142
+      ],
+      "mean_game_rounds": 22.014,
+      "mean_final_dice": 1.288,
+      "dice_lost_per_active_round": 0.18859871964231278,
+      "challenge_accuracy": 0.6252489048187972,
+      "challenges": 2511,
+      "mean_decision_ms": 4.963944554618279,
+      "by_seat": {
+        "0": {
+          "games": 100,
+          "wins": 42,
+          "win_rate": 0.42,
+          "wilson_95_interval": [
+            0.3279838267435473,
+            0.5179351329695703
+          ],
+          "mean_game_rounds": 22,
+          "mean_final_dice": 1.33,
+          "dice_lost_per_active_round": 0.18114511352418558,
+          "challenge_accuracy": 0.6589473684210526,
+          "challenges": 475,
+          "mean_decision_ms": 4.61512569134611
+        },
+        "1": {
+          "games": 100,
+          "wins": 44,
+          "win_rate": 0.44,
+          "wilson_95_interval": [
+            0.34672026630160796,
+            0.5377189534832302
+          ],
+          "mean_game_rounds": 22.28,
+          "mean_final_dice": 1.34,
+          "dice_lost_per_active_round": 0.18503538928210314,
+          "challenge_accuracy": 0.6156941649899397,
+          "challenges": 497,
+          "mean_decision_ms": 4.951075706677017
+        },
+        "2": {
+          "games": 100,
+          "wins": 41,
+          "win_rate": 0.41,
+          "wilson_95_interval": [
+            0.3186731302113651,
+            0.5079856994658921
+          ],
+          "mean_game_rounds": 21.75,
+          "mean_final_dice": 1.35,
+          "dice_lost_per_active_round": 0.18921721099015035,
+          "challenge_accuracy": 0.5840163934426229,
+          "challenges": 488,
+          "mean_decision_ms": 5.0330601813265305
+        },
+        "3": {
+          "games": 100,
+          "wins": 43,
+          "win_rate": 0.43,
+          "wilson_95_interval": [
+            0.33733298524110106,
+            0.5278461045078768
+          ],
+          "mean_game_rounds": 22.02,
+          "mean_final_dice": 1.25,
+          "dice_lost_per_active_round": 0.19349845201238391,
+          "challenge_accuracy": 0.639344262295082,
+          "challenges": 549,
+          "mean_decision_ms": 5.302712710609085
+        },
+        "4": {
+          "games": 100,
+          "wins": 36,
+          "win_rate": 0.36,
+          "wilson_95_interval": [
+            0.2727122040140433,
+            0.4576459754839126
+          ],
+          "mean_game_rounds": 22.02,
+          "mean_final_dice": 1.17,
+          "dice_lost_per_active_round": 0.19441624365482232,
+          "challenge_accuracy": 0.6274900398406374,
+          "challenges": 502,
+          "mean_decision_ms": 4.928575502292026
+        }
+      },
+      "by_start_offset": {
+        "0": {
+          "games": 100,
+          "wins": 42,
+          "win_rate": 0.42,
+          "wilson_95_interval": [
+            0.3279838267435473,
+            0.5179351329695703
+          ],
+          "mean_game_rounds": 21.99,
+          "mean_final_dice": 1.34,
+          "dice_lost_per_active_round": 0.18002951303492376,
+          "challenge_accuracy": 0.6358267716535433,
+          "challenges": 508,
+          "mean_decision_ms": 4.934599130233543
+        },
+        "1": {
+          "games": 100,
+          "wins": 42,
+          "win_rate": 0.42,
+          "wilson_95_interval": [
+            0.3279838267435473,
+            0.5179351329695703
+          ],
+          "mean_game_rounds": 21.8,
+          "mean_final_dice": 1.39,
+          "dice_lost_per_active_round": 0.18637067630356222,
+          "challenge_accuracy": 0.6247379454926625,
+          "challenges": 477,
+          "mean_decision_ms": 5.007990059181974
+        },
+        "2": {
+          "games": 100,
+          "wins": 43,
+          "win_rate": 0.43,
+          "wilson_95_interval": [
+            0.33733298524110106,
+            0.5278461045078768
+          ],
+          "mean_game_rounds": 22.07,
+          "mean_final_dice": 1.36,
+          "dice_lost_per_active_round": 0.1862845445240532,
+          "challenge_accuracy": 0.6491935483870968,
+          "challenges": 496,
+          "mean_decision_ms": 4.961761611490659
+        },
+        "3": {
+          "games": 100,
+          "wins": 41,
+          "win_rate": 0.41,
+          "wilson_95_interval": [
+            0.3186731302113651,
+            0.5079856994658921
+          ],
+          "mean_game_rounds": 22.06,
+          "mean_final_dice": 1.2,
+          "dice_lost_per_active_round": 0.19487179487179487,
+          "challenge_accuracy": 0.6087786259541985,
+          "challenges": 524,
+          "mean_decision_ms": 5.160924814780623
+        },
+        "4": {
+          "games": 100,
+          "wins": 38,
+          "win_rate": 0.38,
+          "wilson_95_interval": [
+            0.29097599252478734,
+            0.47790244704488916
+          ],
+          "mean_game_rounds": 22.15,
+          "mean_final_dice": 1.15,
+          "dice_lost_per_active_round": 0.19572953736654805,
+          "challenge_accuracy": 0.6086956521739131,
+          "challenges": 506,
+          "mean_decision_ms": 4.763517613062942
+        }
+      }
+    },
+    "bayesian-heavy-5": {
+      "players": 5,
+      "opponents": [
+        "bayesian",
+        "bayesian",
+        "bayesian",
+        "bayesian"
+      ],
+      "games": 500,
+      "wins": 91,
+      "win_rate": 0.182,
+      "wilson_95_interval": [
+        0.1506464452041556,
+        0.2182026353293916
+      ],
+      "mean_game_rounds": 22.7,
+      "mean_final_dice": 0.418,
+      "dice_lost_per_active_round": 0.24380121315313397,
+      "challenge_accuracy": 0.6381727725011307,
+      "challenges": 2211,
+      "mean_decision_ms": 4.943378417483396,
+      "by_seat": {
+        "0": {
+          "games": 100,
+          "wins": 14,
+          "win_rate": 0.14,
+          "wilson_95_interval": [
+            0.08526343659939134,
+            0.22137188210963837
+          ],
+          "mean_game_rounds": 22.74,
+          "mean_final_dice": 0.34,
+          "dice_lost_per_active_round": 0.24734607218683652,
+          "challenge_accuracy": 0.6120092378752887,
+          "challenges": 433,
+          "mean_decision_ms": 4.804469148695606
+        },
+        "1": {
+          "games": 100,
+          "wins": 18,
+          "win_rate": 0.18,
+          "wilson_95_interval": [
+            0.1170022549894635,
+            0.2666735838630073
+          ],
+          "mean_game_rounds": 22.71,
+          "mean_final_dice": 0.53,
+          "dice_lost_per_active_round": 0.2337866108786611,
+          "challenge_accuracy": 0.6645435244161358,
+          "challenges": 471,
+          "mean_decision_ms": 4.828870696556845
+        },
+        "2": {
+          "games": 100,
+          "wins": 22,
+          "win_rate": 0.22,
+          "wilson_95_interval": [
+            0.150012823846054,
+            0.31070353514985793
+          ],
+          "mean_game_rounds": 22.75,
+          "mean_final_dice": 0.44,
+          "dice_lost_per_active_round": 0.24268227780734433,
+          "challenge_accuracy": 0.6367816091954023,
+          "challenges": 435,
+          "mean_decision_ms": 5.131577462548737
+        },
+        "3": {
+          "games": 100,
+          "wins": 20,
+          "win_rate": 0.2,
+          "wilson_95_interval": [
+            0.1333669333310325,
+            0.2888291655931589
+          ],
+          "mean_game_rounds": 22.55,
+          "mean_final_dice": 0.44,
+          "dice_lost_per_active_round": 0.23737636647579385,
+          "challenge_accuracy": 0.6724137931034483,
+          "challenges": 464,
+          "mean_decision_ms": 5.010449127358201
+        },
+        "4": {
+          "games": 100,
+          "wins": 17,
+          "win_rate": 0.17,
+          "wilson_95_interval": [
+            0.10893566114059931,
+            0.25548004767601123
+          ],
+          "mean_game_rounds": 22.75,
+          "mean_final_dice": 0.34,
+          "dice_lost_per_active_round": 0.25874514158800666,
+          "challenge_accuracy": 0.5980392156862745,
+          "challenges": 408,
+          "mean_decision_ms": 4.938965305863967
+        }
+      },
+      "by_start_offset": {
+        "0": {
+          "games": 100,
+          "wins": 17,
+          "win_rate": 0.17,
+          "wilson_95_interval": [
+            0.10893566114059931,
+            0.25548004767601123
+          ],
+          "mean_game_rounds": 22.72,
+          "mean_final_dice": 0.35,
+          "dice_lost_per_active_round": 0.24320083682008367,
+          "challenge_accuracy": 0.6196172248803827,
+          "challenges": 418,
+          "mean_decision_ms": 4.660247596293689
+        },
+        "1": {
+          "games": 100,
+          "wins": 22,
+          "win_rate": 0.22,
+          "wilson_95_interval": [
+            0.150012823846054,
+            0.31070353514985793
+          ],
+          "mean_game_rounds": 22.86,
+          "mean_final_dice": 0.53,
+          "dice_lost_per_active_round": 0.23076923076923078,
+          "challenge_accuracy": 0.6777546777546778,
+          "challenges": 481,
+          "mean_decision_ms": 4.5349597622918525
+        },
+        "2": {
+          "games": 100,
+          "wins": 19,
+          "win_rate": 0.19,
+          "wilson_95_interval": [
+            0.12514751509768735,
+            0.27778845379064376
+          ],
+          "mean_game_rounds": 22.47,
+          "mean_final_dice": 0.36,
+          "dice_lost_per_active_round": 0.25480505216913785,
+          "challenge_accuracy": 0.6118721461187214,
+          "challenges": 438,
+          "mean_decision_ms": 5.452488682463382
+        },
+        "3": {
+          "games": 100,
+          "wins": 15,
+          "win_rate": 0.15,
+          "wilson_95_interval": [
+            0.0930598528365663,
+            0.23283559590832364
+          ],
+          "mean_game_rounds": 22.65,
+          "mean_final_dice": 0.44,
+          "dice_lost_per_active_round": 0.2464864864864865,
+          "challenge_accuracy": 0.6241299303944315,
+          "challenges": 431,
+          "mean_decision_ms": 5.0277787740739255
+        },
+        "4": {
+          "games": 100,
+          "wins": 18,
+          "win_rate": 0.18,
+          "wilson_95_interval": [
+            0.1170022549894635,
+            0.2666735838630073
+          ],
+          "mean_game_rounds": 22.8,
+          "mean_final_dice": 0.41,
+          "dice_lost_per_active_round": 0.24453915823122002,
+          "challenge_accuracy": 0.6523702031602708,
+          "challenges": 443,
+          "mean_decision_ms": 5.067384071027819
+        }
+      }
+    }
+  },
+  "by_player_count_equal_table_win_rate": {
+    "2": 0.8333333333333334,
+    "3": 0.7333333333333333,
+    "4": 0.41875,
+    "5": 0.297
+  },
+  "macro_win_rate": 0.5706041666666667,
+  "table_weights": {
+    "duel-random": 0.041666666666666664,
+    "duel-probability": 0.041666666666666664,
+    "duel-bayesian": 0.041666666666666664,
+    "duel-conservative": 0.041666666666666664,
+    "duel-aggressive": 0.041666666666666664,
+    "duel-bluff": 0.041666666666666664,
+    "mixed-3": 0.25,
+    "mixed-4": 0.25,
+    "mixed-5": 0.125,
+    "bayesian-heavy-5": 0.125
+  },
+  "weighting": "equal player-count weight, then equal table weight within each count",
+  "games": 1980,
+  "complete": true
+}

@@ -1,0 +1,102 @@
+{
+  "rules_version": "perudo-1.0",
+  "seed": 20261119,
+  "games": 5,
+  "agent_configurations": [
+    {
+      "class": "ProbabilityAgent",
+      "parameters": {}
+    },
+    {
+      "class": "BayesianAgent",
+      "parameters": {
+        "beta": 8.0,
+        "bluff": 0.15
+      }
+    },
+    {
+      "class": "ConservativeAgent",
+      "parameters": {
+        "min_probability": 0.85
+      }
+    },
+    {
+      "class": "AggressiveAgent",
+      "parameters": {
+        "min_probability": 0.4
+      }
+    },
+    {
+      "class": "BluffAgent",
+      "parameters": {
+        "bluff_rate": 0.2,
+        "min_truth": 0.15,
+        "max_truth": 0.45,
+        "protect_challenge": 0.85
+      }
+    }
+  ],
+  "records_directory": "benchmarks\\example_games",
+  "seating": "cyclic balanced rotation, seat 0 opens; fresh game and policy seeds",
+  "policy": "probability and bayesian maximize immediate safety; random tie breaking",
+  "bayesian_model": {
+    "beta": 8.0,
+    "uniform_action_mixture": 0.15
+  },
+  "seconds": 0.6443502999609336,
+  "actions": 541,
+  "rounds": 108,
+  "results": [
+    {
+      "entry": 0,
+      "agent": "probability",
+      "wins": 1,
+      "win_rate": 0.2,
+      "wilson_95_interval": [
+        0.03622410863243014,
+        0.6244653702374747
+      ]
+    },
+    {
+      "entry": 1,
+      "agent": "bayesian",
+      "wins": 3,
+      "win_rate": 0.6,
+      "wilson_95_interval": [
+        0.2307242812760128,
+        0.882379225767352
+      ]
+    },
+    {
+      "entry": 2,
+      "agent": "conservative",
+      "wins": 1,
+      "win_rate": 0.2,
+      "wilson_95_interval": [
+        0.03622410863243014,
+        0.6244653702374747
+      ]
+    },
+    {
+      "entry": 3,
+      "agent": "aggressive",
+      "wins": 0,
+      "win_rate": 0.0,
+      "wilson_95_interval": [
+        0.0,
+        0.43448246478317476
+      ]
+    },
+    {
+      "entry": 4,
+      "agent": "bluff",
+      "wins": 0,
+      "win_rate": 0.0,
+      "wilson_95_interval": [
+        0.0,
+        0.43448246478317476
+      ]
+    }
+  ],
+  "limitations": "Exploratory fixed-table comparison, not a strength ranking; intervals are approximate binomial summaries."
+}

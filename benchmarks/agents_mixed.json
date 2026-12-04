@@ -1,0 +1,47 @@
+{
+  "rules_version": "perudo-1.0",
+  "seed": 20261119,
+  "games": 300,
+  "seating": "cyclic balanced rotation, seat 0 opens; fresh game and policy seeds",
+  "policy": "probability and bayesian maximize immediate safety; random tie breaking",
+  "bayesian_model": {
+    "beta": 8.0,
+    "uniform_action_mixture": 0.15
+  },
+  "seconds": 6.513337800046429,
+  "actions": 14638,
+  "rounds": 3386,
+  "results": [
+    {
+      "entry": 0,
+      "agent": "random",
+      "wins": 0,
+      "win_rate": 0.0,
+      "wilson_95_interval": [
+        8.673617379884035e-19,
+        0.012642971224546034
+      ]
+    },
+    {
+      "entry": 1,
+      "agent": "probability",
+      "wins": 34,
+      "win_rate": 0.11333333333333333,
+      "wilson_95_interval": [
+        0.082244501875291,
+        0.15419939587169124
+      ]
+    },
+    {
+      "entry": 2,
+      "agent": "bayesian",
+      "wins": 266,
+      "win_rate": 0.8866666666666667,
+      "wilson_95_interval": [
+        0.8458006041283088,
+        0.9177554981247089
+      ]
+    }
+  ],
+  "limitations": "Exploratory fixed-table comparison, not a strength ranking; intervals are approximate binomial summaries."
+}

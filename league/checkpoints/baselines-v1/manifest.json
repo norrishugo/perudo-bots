@@ -1,0 +1,14 @@
+{
+  "format": "perudo-policy-1",
+  "id": "baselines-v1",
+  "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+  "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+  "classes": [
+    "RandomAgent",
+    "ProbabilityAgent",
+    "BayesianAgent",
+    "ConservativeAgent",
+    "AggressiveAgent",
+    "BluffAgent"
+  ]
+}

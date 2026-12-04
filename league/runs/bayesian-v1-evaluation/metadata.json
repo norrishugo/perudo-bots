@@ -1,0 +1,236 @@
+{
+  "format": "perudo-league-report-1",
+  "suite": {
+    "format": "perudo-suite-1",
+    "id": "evaluation-v1",
+    "split": "evaluation",
+    "rules_version": "perudo-1.0",
+    "seed": 20261119,
+    "cycles": 20,
+    "opponents": {
+      "random": {
+        "checkpoint": "baselines-v1",
+        "class": "RandomAgent",
+        "parameters": {}
+      },
+      "probability": {
+        "checkpoint": "baselines-v1",
+        "class": "ProbabilityAgent",
+        "parameters": {}
+      },
+      "bayesian": {
+        "checkpoint": "baselines-v1",
+        "class": "BayesianAgent",
+        "parameters": {}
+      },
+      "conservative": {
+        "checkpoint": "baselines-v1",
+        "class": "ConservativeAgent",
+        "parameters": {}
+      },
+      "aggressive": {
+        "checkpoint": "baselines-v1",
+        "class": "AggressiveAgent",
+        "parameters": {}
+      },
+      "bluff": {
+        "checkpoint": "baselines-v1",
+        "class": "BluffAgent",
+        "parameters": {}
+      }
+    },
+    "tables": [
+      {
+        "id": "duel-random",
+        "opponents": [
+          "random"
+        ]
+      },
+      {
+        "id": "duel-probability",
+        "opponents": [
+          "probability"
+        ]
+      },
+      {
+        "id": "duel-bayesian",
+        "opponents": [
+          "bayesian"
+        ]
+      },
+      {
+        "id": "duel-conservative",
+        "opponents": [
+          "conservative"
+        ]
+      },
+      {
+        "id": "duel-aggressive",
+        "opponents": [
+          "aggressive"
+        ]
+      },
+      {
+        "id": "duel-bluff",
+        "opponents": [
+          "bluff"
+        ]
+      },
+      {
+        "id": "mixed-3",
+        "opponents": [
+          "probability",
+          "bluff"
+        ]
+      },
+      {
+        "id": "mixed-4",
+        "opponents": [
+          "conservative",
+          "aggressive",
+          "bayesian"
+        ]
+      },
+      {
+        "id": "mixed-5",
+        "opponents": [
+          "probability",
+          "bayesian",
+          "aggressive",
+          "bluff"
+        ]
+      },
+      {
+        "id": "bayesian-heavy-5",
+        "opponents": [
+          "bayesian",
+          "bayesian",
+          "bayesian",
+          "bayesian"
+        ]
+      }
+    ],
+    "promotion": {
+      "alpha": 0.05,
+      "min_macro_gain": 0.02,
+      "max_table_loss": 0.05
+    }
+  },
+  "suite_sha256": "d00e44659390ff8a648f315dc82e003403262bf32b6b4b4005353933138ef92a",
+  "candidate": {
+    "id": "bayesian-v1",
+    "policy": {
+      "checkpoint": "baselines-v1",
+      "class": "BayesianAgent",
+      "parameters": {}
+    }
+  },
+  "candidate_manifest": {
+    "format": "perudo-policy-1",
+    "id": "baselines-v1",
+    "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+    "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+    "classes": [
+      "RandomAgent",
+      "ProbabilityAgent",
+      "BayesianAgent",
+      "ConservativeAgent",
+      "AggressiveAgent",
+      "BluffAgent"
+    ]
+  },
+  "opponent_manifests": {
+    "random": {
+      "format": "perudo-policy-1",
+      "id": "baselines-v1",
+      "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+      "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+      "classes": [
+        "RandomAgent",
+        "ProbabilityAgent",
+        "BayesianAgent",
+        "ConservativeAgent",
+        "AggressiveAgent",
+        "BluffAgent"
+      ]
+    },
+    "probability": {
+      "format": "perudo-policy-1",
+      "id": "baselines-v1",
+      "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+      "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+      "classes": [
+        "RandomAgent",
+        "ProbabilityAgent",
+        "BayesianAgent",
+        "ConservativeAgent",
+        "AggressiveAgent",
+        "BluffAgent"
+      ]
+    },
+    "bayesian": {
+      "format": "perudo-policy-1",
+      "id": "baselines-v1",
+      "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+      "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+      "classes": [
+        "RandomAgent",
+        "ProbabilityAgent",
+        "BayesianAgent",
+        "ConservativeAgent",
+        "AggressiveAgent",
+        "BluffAgent"
+      ]
+    },
+    "conservative": {
+      "format": "perudo-policy-1",
+      "id": "baselines-v1",
+      "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+      "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+      "classes": [
+        "RandomAgent",
+        "ProbabilityAgent",
+        "BayesianAgent",
+        "ConservativeAgent",
+        "AggressiveAgent",
+        "BluffAgent"
+      ]
+    },
+    "aggressive": {
+      "format": "perudo-policy-1",
+      "id": "baselines-v1",
+      "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+      "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+      "classes": [
+        "RandomAgent",
+        "ProbabilityAgent",
+        "BayesianAgent",
+        "ConservativeAgent",
+        "AggressiveAgent",
+        "BluffAgent"
+      ]
+    },
+    "bluff": {
+      "format": "perudo-policy-1",
+      "id": "baselines-v1",
+      "source_sha256": "3b5b5d26e13c9082a2875be90e2b0c9d5bc745c19cc3769e6f48562a7beb545f",
+      "engine_sha256": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687",
+      "classes": [
+        "RandomAgent",
+        "ProbabilityAgent",
+        "BayesianAgent",
+        "ConservativeAgent",
+        "AggressiveAgent",
+        "BluffAgent"
+      ]
+    }
+  },
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "evaluation_code_sha256": {
+    "league.py": "33d25d71415b2cf9dee8e18f085d7cfc240df934a9c5b24c8a13572101637604",
+    "runner.py": "42887c5a9b85438278c87c711a3c5c461d130933f72c445ac74b1c2e1610f507",
+    "checkpoints.py": "7276da4e2b859d8cc8e7eed04f1774cbade60259df3c42b1ca5eccc7223a0fb1",
+    "engine.py": "1ca7c0bdf66494daebfd9c6fb2b3d28ca0018517f0bed28a9c31d8d813f7a687"
+  }
+}

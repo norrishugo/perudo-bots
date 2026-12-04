@@ -1,0 +1,48 @@
+{
+  "rules_version": "perudo-1.0",
+  "seed": 20261119,
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "policy": "uniform random legal action; separate seeded policy RNG",
+  "logging": "in-memory action traces; no per-move disk or console output",
+  "timing": "single process; simulation includes trace recording; replay includes initialization",
+  "results": [
+    {
+      "players": 2,
+      "games": 1000,
+      "transitions": 32639,
+      "simulation_seconds": 0.13957869994919747,
+      "games_per_second": 7164.416922954366,
+      "replay_seconds": 0.08361159998457879,
+      "engine_transitions_per_second": 390364.4949506993
+    },
+    {
+      "players": 3,
+      "games": 1000,
+      "transitions": 59086,
+      "simulation_seconds": 0.2473502999637276,
+      "games_per_second": 4042.8493523017514,
+      "replay_seconds": 0.1718510000500828,
+      "engine_transitions_per_second": 343821.10073715297
+    },
+    {
+      "players": 4,
+      "games": 1000,
+      "transitions": 86306,
+      "simulation_seconds": 0.40596000000368804,
+      "games_per_second": 2463.296876517182,
+      "replay_seconds": 0.2644563999492675,
+      "engine_transitions_per_second": 326352.4725306579
+    },
+    {
+      "players": 5,
+      "games": 1000,
+      "transitions": 114110,
+      "simulation_seconds": 0.5982214000541717,
+      "games_per_second": 1671.62191106745,
+      "replay_seconds": 0.37187779997475445,
+      "engine_transitions_per_second": 306848.1098031303
+    }
+  ]
+}

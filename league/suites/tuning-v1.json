@@ -1,0 +1,116 @@
+{
+  "format": "perudo-suite-1",
+  "id": "tuning-v1",
+  "split": "tuning",
+  "rules_version": "perudo-1.0",
+  "seed": 20261119,
+  "cycles": 2,
+  "opponents": {
+    "random": {
+      "checkpoint": "baselines-v1",
+      "class": "RandomAgent",
+      "parameters": {}
+    },
+    "probability": {
+      "checkpoint": "baselines-v1",
+      "class": "ProbabilityAgent",
+      "parameters": {}
+    },
+    "bayesian": {
+      "checkpoint": "baselines-v1",
+      "class": "BayesianAgent",
+      "parameters": {}
+    },
+    "conservative": {
+      "checkpoint": "baselines-v1",
+      "class": "ConservativeAgent",
+      "parameters": {}
+    },
+    "aggressive": {
+      "checkpoint": "baselines-v1",
+      "class": "AggressiveAgent",
+      "parameters": {}
+    },
+    "bluff": {
+      "checkpoint": "baselines-v1",
+      "class": "BluffAgent",
+      "parameters": {}
+    }
+  },
+  "tables": [
+    {
+      "id": "duel-random",
+      "opponents": [
+        "random"
+      ]
+    },
+    {
+      "id": "duel-probability",
+      "opponents": [
+        "probability"
+      ]
+    },
+    {
+      "id": "duel-bayesian",
+      "opponents": [
+        "bayesian"
+      ]
+    },
+    {
+      "id": "duel-conservative",
+      "opponents": [
+        "conservative"
+      ]
+    },
+    {
+      "id": "duel-aggressive",
+      "opponents": [
+        "aggressive"
+      ]
+    },
+    {
+      "id": "duel-bluff",
+      "opponents": [
+        "bluff"
+      ]
+    },
+    {
+      "id": "mixed-3",
+      "opponents": [
+        "probability",
+        "bluff"
+      ]
+    },
+    {
+      "id": "mixed-4",
+      "opponents": [
+        "conservative",
+        "aggressive",
+        "bayesian"
+      ]
+    },
+    {
+      "id": "mixed-5",
+      "opponents": [
+        "probability",
+        "bayesian",
+        "aggressive",
+        "bluff"
+      ]
+    },
+    {
+      "id": "bayesian-heavy-5",
+      "opponents": [
+        "bayesian",
+        "bayesian",
+        "bayesian",
+        "bayesian"
+      ]
+    }
+  ],
+  "promotion": {
+    "alpha": 0.05,
+    "min_macro_gain": 0.02,
+    "max_table_loss": 0.05
+  }
+}

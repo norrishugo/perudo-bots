@@ -1,0 +1,8 @@
+{
+  "id": "probability-v1",
+  "policy": {
+    "checkpoint": "baselines-v1",
+    "class": "ProbabilityAgent",
+    "parameters": {}
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "baseline": "probability-v1",
+  "candidate": "bayesian-v1",
+  "status": "inconclusive",
+  "macro_change": 0.21821875000000002,
+  "macro_simultaneous_interval": [
+    0.15132137450070754,
+    0.2851161254992925
+  ],
+  "tables": {
+    "duel-random": {
+      "change": 0.0,
+      "simultaneous_interval": [
+        -0.27583452301407785,
+        0.27583452301407785
+      ]
+    },
+    "duel-probability": {
+      "change": 0.43750000000000006,
+      "simultaneous_interval": [
+        0.1616654769859222,
+        0.713334523014078
+      ]
+    },
+    "duel-bayesian": {
+      "change": 0.3875,
+      "simultaneous_interval": [
+        0.11166547698592216,
+        0.6633345230140779
+      ]
+    },
+    "duel-conservative": {
+      "change": 0.19999999999999996,
+      "simultaneous_interval": [
+        -0.07583452301407789,
+        0.4758345230140778
+      ]
+    },
+    "duel-aggressive": {
+      "change": -0.11250000000000004,
+      "simultaneous_interval": [
+        -0.3883345230140779,
+        0.1633345230140778
+      ]
+    },
+    "duel-bluff": {
+      "change": 0.26249999999999996,
+      "simultaneous_interval": [
+        -0.013334523014077893,
+        0.5383345230140778
+      ]
+    },
+    "mixed-3": {
+      "change": 0.2666666666666666,
+      "simultaneous_interval": [
+        0.0827769846572814,
+        0.4505563486760518
+      ]
+    },
+    "mixed-4": {
+      "change": 0.209375,
+      "simultaneous_interval": [
+        0.07145773849296108,
+        0.34729226150703896
+      ]
+    },
+    "mixed-5": {
+      "change": 0.22199999999999998,
+      "simultaneous_interval": [
+        0.11166619079436883,
+        0.3323338092056311
+      ]
+    },
+    "bayesian-heavy-5": {
+      "change": 0.18,
+      "simultaneous_interval": [
+        0.06966619079436885,
+        0.2903338092056311
+      ]
+    }
+  },
+  "confirmed_regressions": [],
+  "criteria": {
+    "alpha": 0.05,
+    "min_macro_gain": 0.02,
+    "max_table_loss": 0.05
+  },
+  "method": "Independent-game Hoeffding bounds; union bound across tables and macro. No automatic promotion mutation."
+}

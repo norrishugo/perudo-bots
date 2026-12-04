@@ -1,0 +1,8 @@
+{
+  "id": "bayesian-v1",
+  "policy": {
+    "checkpoint": "baselines-v1",
+    "class": "BayesianAgent",
+    "parameters": {}
+  }
+}
